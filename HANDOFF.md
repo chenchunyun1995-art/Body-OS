@@ -92,9 +92,6 @@ npm run pack:handoff:full
 unzip health-link-handoff-YYYYMMDD.zip
 cd health-link
 
-# 若是 slim 包：
-npm install
-
 cp .env.example .env.local
 # 填入 API Key
 

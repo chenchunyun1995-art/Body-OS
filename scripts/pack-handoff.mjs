@@ -54,7 +54,10 @@ if (includeDeps) {
   );
 } else {
   // Slim pack: git-tracked files only (no .git, node_modules, .env.local)
-  execFileSync('git', ['archive', '--format=zip', '-o', zipPath, 'HEAD'], { cwd: ROOT, stdio: 'inherit' });
+  execFileSync('git', ['archive', '--format=zip', '--prefix=health-link/', '-o', zipPath, 'HEAD'], {
+    cwd: ROOT,
+    stdio: 'inherit',
+  });
 }
 
 const sizeMb = (fs.statSync(zipPath).size / (1024 * 1024)).toFixed(1);
