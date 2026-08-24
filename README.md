@@ -21,7 +21,7 @@ npm run dev
 访问 http://localhost:3000
 
 ### 健康解读 Agent（H5）
-
+在线体验demo：https://rdgzh34g35.app.weavefox.cn
 手机友好入口：**http://localhost:3000/agent**
 
 - 上传 PDF / 拍照 → 本地/服务端解析 → 规则红旗（即时）→ LLM 摘要与 Top 异常解读 → 随访问答
@@ -61,7 +61,7 @@ npm start
 
 `auto` 模式下优先级：**百炼 → 混元 → Gemini**（按已配置的有效 Key）。
 
-### 配置示例（一人公司 · 百炼为主）
+### 配置示例
 
 ```bash
 cp .env.example .env.local
